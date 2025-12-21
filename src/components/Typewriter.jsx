@@ -1,5 +1,6 @@
 import { useEffect, useRef, useState } from 'react';
 import '../App.css';
+import playlistImg from '../assets/playlist-img.jpg';
 
 const Typewriter = ({
   texts = [],
@@ -15,6 +16,17 @@ const Typewriter = ({
   const currentCharIndex = useRef(0);
   const isDeleting = useRef(false);
   const timeoutRef = useRef(null);
+  const endOfPageRef = useRef(null);
+
+  const scrollToBottom = () => {
+    endOfPageRef.current?.scrollIntoView({ behavior: 'smooth' });
+  };
+
+  useEffect(() => {
+    if (displayText.length === texts.length) {
+      scrollToBottom();
+    }
+  }, [displayText]);
 
   useEffect(() => {
     currentTextIndex.current = 0;
@@ -70,18 +82,24 @@ const Typewriter = ({
           __html: displayText.replace(/\n/g, '<br />'),
         }}
       />
-      {displayText.length === texts.length && (
-        //acá creo que iría mejor una imagen, sino, sacar el blinking caret
-        <a
-          href="https://open.spotify.com/playlist/4fB7ksYJHwQCfhuqOF3Jla?si=0cfca33d886c43e2"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          you make loving fun
-        </a>
-      )}
+      <div className="playlist">
+        <div
+          className={
+            displayText.length === texts.length
+              ? 'playlist-cover-show'
+              : 'playlist-cover'
+          }
+        ></div>
+        <iframe
+          allow="autoplay *; encrypted-media *; fullscreen *; clipboard-write"
+          frameborder="0"
+          height="450"
+          sandbox="allow-forms allow-popups allow-same-origin allow-scripts allow-storage-access-by-user-activation allow-top-navigation-by-user-activation"
+          src="https://embed.music.apple.com/ar/playlist/you-make-loving-fun/pl.u-oZylD69FGmpqxpj"
+        ></iframe>
+      </div>
+      <div ref={endOfPageRef} />
     </div>
   );
 };
-
 export default Typewriter;

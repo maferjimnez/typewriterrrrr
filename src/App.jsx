@@ -9,14 +9,13 @@ const App = () => {
   ...
   ...
   bet you wanna know what it is...
-  well, you're gonna have to pay a MILLION dollars if you wanna know what it is
+  well, you're gonna have to pay a MILLION dollars if you wanna find out
   ¯\_(ツ)_/¯
 
   i'm just kidding, it's... a playlist!
-
-  yeah yeah, i got apple music for you... whatever
+  (yeah yeah, i got apple music for you... whatever)
   <3
-  
+
   here:`;
 
   return (
