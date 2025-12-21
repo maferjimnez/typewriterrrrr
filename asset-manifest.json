@@ -1,0 +1,14 @@
+{
+  "files": {
+    "main.css": "/typewriter/static/css/main.4e5291e1.css",
+    "main.js": "/typewriter/static/js/main.817761bf.js",
+    "static/media/playlist-img.jpg": "/typewriter/static/media/playlist-img.91b1b9d6c0730428d5ec.jpg",
+    "index.html": "/typewriter/index.html",
+    "main.4e5291e1.css.map": "/typewriter/static/css/main.4e5291e1.css.map",
+    "main.817761bf.js.map": "/typewriter/static/js/main.817761bf.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.4e5291e1.css",
+    "static/js/main.817761bf.js"
+  ]
+}
