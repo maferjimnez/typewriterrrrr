@@ -2,7 +2,7 @@ import './App.css';
 import Typewriter from './components/Typewriter.jsx';
 
 const App = () => {
-  const text = `This might be a silly gift but oh well, i am, after all, a silly girl. So here's a handmade gift made with tonsssss of love (and patience... also lots of cutouts), hope you like it :-)
+  const typewriterText = `This might be a silly gift but oh well, i am, after all, a silly girl. So here's a handmade gift made with tonsssss of love (and patience... also lots of cutouts), hope you like it :-)
 
   oh! and there's something else...
   ...
@@ -20,7 +20,7 @@ const App = () => {
 
   return (
     <div className="App">
-      <Typewriter texts={text} typingSpeed={10} animationType="typeonly" />
+      <Typewriter texts={typewriterText} typingSpeed={10} animationType="typeonly" />
     </div>
   );
 };
